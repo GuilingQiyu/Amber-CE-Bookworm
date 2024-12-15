@@ -25,7 +25,7 @@ Please use `git clone --recurse-submodules` to obtain the env
 
 ### Manual Install（Debian/Fedora/Arch)
 
-Share Link：https://pan.huang1111.cn/s/jR1GdUy
+Share Link：https://share.spark-app.store/index.php?share/folder&user=1&sid=wHP86Kp4
 
 Ubuntu 18.04 Need install https://packages.debian.org/buster/bubblewrap
 

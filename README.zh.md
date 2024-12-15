@@ -20,7 +20,7 @@
 ### 手动安装（Debian/Fedora/Arch)
 
 
-分享链接：https://pan.huang1111.cn/s/jR1GdUy
+分享链接：https://share.spark-app.store/index.php?share/folder&user=1&sid=wHP86Kp4
 
 Ubuntu 18.04 需要安装 https://packages.debian.org/buster/bubblewrap 
 
