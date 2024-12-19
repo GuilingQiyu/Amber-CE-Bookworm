@@ -1,5 +1,5 @@
-amber-ce-bookworm (12.4.14-4) UNRELEASED; urgency=low
-
+amber-ce-bookworm (12.4.15) UNRELEASED; urgency=low
+  * fix: Can't pass args via bwrap
   * fix: Auto upgrade service always pop up upgradable notifier
   * fix: /etc/apt/sources.list only request main repo
   * fix: sudo function error: Need sudo sudo to really sudo
