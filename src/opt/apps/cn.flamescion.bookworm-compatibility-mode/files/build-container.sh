@@ -40,7 +40,7 @@ sudo rm -rf ace-env
 
 pushd flamescion-container-tools/ace-host-integration
 
-dpkg-deb -Z xz -b . ../ace-host-integration.deb
+#dpkg-deb -Z xz -b . ../ace-host-integration.deb
 
 popd
 
