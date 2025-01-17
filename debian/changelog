@@ -1,9 +1,10 @@
-amber-ce-bookworm (12.4.15-1) UNRELEASED; urgency=low
+amber-ce-bookworm (12.5) UNRELEASED; urgency=low
   * fix: Can't pass args via bwrap
   * fix: Auto upgrade service always pop up upgradable notifier
   * fix: /etc/apt/sources.list only request main repo
   * fix: sudo function error: Need sudo sudo to really sudo
   * fix: ACE Host Integration fail
   * adjust: remove dpkg from building depends
+  * 把默认目录改为 amber-ce-bookworm
 
  -- shenmo <shenmo@spark-app.store>  Wed, 25 Sep 2024 23:15:49 +0800
