@@ -16,14 +16,7 @@ With the help of bubblewrap, a super tiny container solution, you can run a `Deb
 Please use `git clone --recurse-submodules` to obtain the env
 
 
-## Install Guide
-
-
-### Quick Install (Need to install Spark Store first)
-
-[spk://store/tools/cn.flamescion.bookworm-compatibility-mode/](https://spk-resolv.spark-app.store/?spk=spk://store/tools/cn.flamescion.bookworm-compatibility-mode/)
-
-### Manual Install（Debian/Fedora/Arch)
+## Install Guide（Debian/Fedora/Arch)
 
 Share Link：https://share.spark-app.store/index.php?share/folder&user=1&sid=wHP86Kp4
 
@@ -32,17 +25,10 @@ Ubuntu 18.04 Need install https://packages.debian.org/buster/bubblewrap
 Arch: `yay -S amber-ce-bookworm`
 
 
-### Amber-CE x86
-
-Use LAT to run a x86 bookworm container. Can install x86 debs and run x86 apps 
-
-https://pan.huang1111.cn/s/P63D6Cm
-
-
 ---
 
 
-## Build Guide
+## Build From.Source
 
 ### Debian
 

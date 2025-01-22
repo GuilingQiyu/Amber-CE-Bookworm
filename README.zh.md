@@ -11,13 +11,7 @@
 
 请使用 `git clone --recurse-submodules` 来获取
 
-## 安装指南
-
-### 快捷安装 (需要安装星火应用商店)
-
-[spk://store/tools/cn.flamescion.bookworm-compatibility-mode/](https://spk-resolv.spark-app.store/?spk=spk://store/tools/cn.flamescion.bookworm-compatibility-mode/)
-
-### 手动安装（Debian/Fedora/Arch)
+## 安装指南 （Debian/Fedora/Arch)
 
 
 分享链接：https://share.spark-app.store/index.php?share/folder&user=1&sid=wHP86Kp4
@@ -29,7 +23,7 @@ Arch：`yay -S amber-ce-bookworm`
 ---
 
 
-## 构建指南
+## 从源代码构建指南
 
 ### Debian
 
