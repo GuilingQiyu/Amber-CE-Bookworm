@@ -1,4 +1,4 @@
-amber-ce-bookworm (12.6.0) UNRELEASED; urgency=low
+amber-ce-bookworm (12.6.1) UNRELEASED; urgency=low
   * fix: Can't pass args via bwrap
   * fix: Auto upgrade service always pop up upgradable notifier
   * fix: /etc/apt/sources.list only request main repo
