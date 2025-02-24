@@ -2,5 +2,5 @@
 if [ "$UID" = "0" ];then
 /usr/bin/sudo $@
 else
-host-spawn sudo bookworm-run sudo $@
+host-spawn sudo bookworm-run sudo env IS_ACE_ENV="1" "$@"
 fi
