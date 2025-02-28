@@ -19,7 +19,7 @@ fi
 /opt/apps/$PACKAGE_NAME/files/bin/ace-init
 
 
-if [ "${PACKAGE_NAME}" = "cn.flamescion.bookworm-compatibility-mode" ];then
+if [ "${PACKAGE_NAME}" = "amber-ce-bookworm" ];then
 systemctl daemon-reload
 systemctl enable ace-bookworm-auto-upgrade
 systemctl start ace-bookworm-auto-upgrade
