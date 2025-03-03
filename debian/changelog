@@ -1,7 +1,8 @@
-amber-ce-bookworm (12.6.4) UNRELEASED; urgency=low
+amber-ce-bookworm (12.6.5) UNRELEASED; urgency=low
   * 修复 Arch 下无法在容器中使用 Bwrap
   * 修复 bwrap 下无法使用N卡加速
   * 修复 无法启动自动更新
+  * 修复 绝对路径图标路径检查出错
  -- shenmo <shenmo@spark-app.store>  Wed, 25 Sep 2024 23:15:49 +0800
 
 
