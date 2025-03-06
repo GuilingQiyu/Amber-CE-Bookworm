@@ -21,12 +21,12 @@ fi
 
 if [ "${PACKAGE_NAME}" = "amber-ce-bookworm" ];then
 systemctl daemon-reload
-systemctl enable ace-bookworm-auto-upgrade
-systemctl start ace-bookworm-auto-upgrade
+systemctl enable amber-ce-bookworm-auto-upgrade
+systemctl start amber-ce-bookworm-auto-upgrade
         # enable kernel.unprivileged_userns_clone
         # disable kernel.apparmor_restrict_unprivileged_unconfined and kernel.apparmor_restrict_unprivileged_userns
-        if [ -f /usr/lib/sysctl.d/amber-ce.conf ];then
-                sysctl -p /usr/lib/sysctl.d/amber-ce.conf
+        if [ -f /usr/lib/sysctl.d/amber-ce-bookworm.conf ];then
+                sysctl -p /usr/lib/sysctl.d/amber-ce-bookworm.conf
         fi
 
 fi
