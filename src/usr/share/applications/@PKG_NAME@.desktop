@@ -1,0 +1,11 @@
+[Desktop Entry]
+Categories=utils
+Exec=@EXEC_NAME@ %U
+Icon=@PKG_NAME@
+Name=Amber CE @PRETTY_NAME@
+Name[zh_CN]=ACE @PRETTY_NAME@兼容环境
+Keywords=BCM,ACE,ace,mode
+StartupNotify=true
+Type=Application
+Terminal=true
+Categories=System
