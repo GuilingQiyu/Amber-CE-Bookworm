@@ -10,7 +10,13 @@ override_dh_auto_configure:
 	cp -r src/ pkg/
 	bash replacer.sh pkg/
 	cd pkg/opt/apps/amber-ce-bookworm/files && bash build-container.sh $(shell uname -m)
+    mkdir pkg/usr/bin
+    ln -vfs ../../opt/apps/amber-ce-bookworm/files/bin/ace-run pkg/usr/bin/bookworm-run
+    ln -vfs ../../opt/apps/amber-ce-bookworm/files/bin/amber-ce-configure-nvidia pkg/usr/bin/amber-ce-bookworm-configure-nvidia
 
 override_dh_dwz:
 
 override_dh_strip:
+
+override_dh_clean:
+	rm -vfr pkg/ && dh_clean
