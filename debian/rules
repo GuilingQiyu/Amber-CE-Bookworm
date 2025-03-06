@@ -8,6 +8,7 @@
 override_dh_auto_configure:
 	rm -rf pkg/    
 	cp -r src/ pkg/
+	bash replacer.sh pkg/
 	cd pkg/opt/apps/amber-ce-bookworm/files && bash build-container.sh $(shell uname -m)
 
 override_dh_dwz:
