@@ -20,6 +20,18 @@ Ubuntu 18.04 需要安装 https://packages.debian.org/buster/bubblewrap
 
 Arch：`yay -S amber-ce-bookworm`
 
+使用方法：在宿主机使用 bookworm-run 进入环境，亦可直接在 bookworm-run 后添加要执行的指令
+
+## ACE x86
+
+仅适用于龙芯新世界发行版（deepin/debian/AOSC OS)
+
+安装后可在龙芯上依赖 LATX 运行一个 amd64 Debian Bookworm
+
+使用方法： bookworm-run-x86 
+
+https://share.spark-app.store/index.php?share/folder&user=1&sid=GnktisUQ
+
 ---
 
 

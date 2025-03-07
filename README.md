@@ -24,6 +24,18 @@ Ubuntu 18.04 Need install https://packages.debian.org/buster/bubblewrap
 
 Arch: `yay -S amber-ce-bookworm`
 
+Usage: Run `bookworm-run` in host OS. You can also add command direct after `bookworm-run`
+
+
+## ACE x86
+
+Only capable with ABI2 Distros（deepin/debian/AOSC OS)
+
+Run an amd64 Debian Bookworm container via LATX
+
+Command： bookworm-run-x86 
+
+https://share.spark-app.store/index.php?share/folder&user=1&sid=GnktisUQ
 
 ---
 
