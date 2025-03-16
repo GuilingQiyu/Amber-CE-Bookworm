@@ -19,7 +19,7 @@ fi
 # 2\. 目标目录准备
 ACE_DIR="/opt/apps/@PKG_NAME@/files/ace-env"
 if [[ ! -e "${ACE_DIR}" ]];then
-log.error "未检测到 ACE Bookworm 安装，请安装后再试 ACE Bookworm is not detected. Please try again after installation"
+log.error "未检测到 @PKG_NAME@安装，请安装后再试 @PKG_NAME@ is not detected. Please try again after installation"
 log.info "请按回车关闭... Press Enter to close..."
 read
 exit 1
