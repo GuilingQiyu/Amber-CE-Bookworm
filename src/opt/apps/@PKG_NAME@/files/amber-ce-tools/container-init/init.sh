@@ -120,8 +120,12 @@ unlink /amber-ce-tools/bin-override/host-spawn
 ln -sfv /amber-ce-tools/bin-override/host-spawn-$(uname -m) /amber-ce-tools/bin-override/host-spawn
 
 ## install host-integration
+pushd /amber-ce-tools/ace-host-integration
 
-apt install --reinstall /amber-ce-tools/ace-host-integration.deb
+dpkg-deb -Z xz -b . ../ace-host-integration.deb
+
+popd
+apt install --reinstall /amber-ce-tools/ace-host-integration.deb -y
 
 
 cd /amber-ce-tools/data-dir/
