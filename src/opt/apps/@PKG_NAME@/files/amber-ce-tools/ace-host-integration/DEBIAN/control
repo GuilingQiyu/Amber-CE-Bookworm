@@ -5,4 +5,5 @@ Priority: optional
 Depends: bash
 Maintainer: shenmo <shenmo@spark-app.store>
 Architecture: all
+Conflicts: @PKG_NAME@
 Description: ace-host-integration
