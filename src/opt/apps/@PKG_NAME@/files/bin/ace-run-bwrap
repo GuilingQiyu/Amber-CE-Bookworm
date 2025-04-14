@@ -88,7 +88,7 @@ done
 ##########合成bwrap 3. 环境变量和目录绑定配置段
 # 添加环境变量和其他初始设置
 ENV_VARS=(
-    "FAKEROOTDONTTRYCHOWN" "1"
+    "FAKEROOTDONTTRYCHOWN 1"
     "PULSE_SERVER /run/user/\$uid/pulse/native"
     "PATH /amber-ce-tools/bin-override:\$PATH"
     "IS_ACE_ENV 1"
