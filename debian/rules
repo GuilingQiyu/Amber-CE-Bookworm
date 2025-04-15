@@ -6,6 +6,8 @@
 	dh $@
 	
 override_dh_auto_configure:
+	rm -vfr pkg/
+	cp -r src/ pkg/
 	bash build-pkg.sh pkg/
 
 override_dh_dwz:

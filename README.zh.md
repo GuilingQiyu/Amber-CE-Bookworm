@@ -37,7 +37,7 @@ https://share.spark-app.store/index.php?share/folder&user=1&sid=GnktisUQ
 
 ## 从源代码构建指南
 
-Single Build: ./build-pkg.sh pkg
+
 
 ### Debian
 
@@ -55,3 +55,8 @@ dpkg-buildpackage -us -uc -b
 `yay -S amber-ce-bookworm`
 
 ---
+
+Single Build: 
+
+cp -r src/ pkg/
+./build-pkg.sh pkg/
