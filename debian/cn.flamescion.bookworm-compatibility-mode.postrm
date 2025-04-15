@@ -3,8 +3,8 @@ PACKAGE_NAME="$DPKG_MAINTSCRIPT_PACKAGE"
 
 if [ "${PACKAGE_NAME}" = "cn.flamescion.bookworm-compatibility-mode" ];then
 PACKAGE_NAME=amber-ce-bookworm # 为了后面正确清理
-systemctl stop amber-ce-bookworm-auto-upgrade
-systemctl disable amber-ce-bookworm-auto-upgrade
+systemctl stop $PACKAGE_NAME-auto-upgrade
+systemctl disable $PACKAGE_NAME-auto-upgrade
 fi
 
 
