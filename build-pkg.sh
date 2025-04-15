@@ -39,6 +39,6 @@ target_dir="${1}"   # 要处理的目标目录
 	rm -rf ${target_dir}/    
 	cp -r src/ ${target_dir}/
 	bash replacer.sh ${target_dir}/
-	cd pkg/opt/apps/$PKG_NAME/files && bash build-container.sh $(shell uname -m)
+	cd pkg/opt/apps/$PKG_NAME/files && bash build-container.sh $(uname -m)
 	bash linker.sh ${target_dir}/
 popd
