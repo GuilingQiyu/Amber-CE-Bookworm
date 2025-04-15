@@ -21,7 +21,7 @@ read_config() {
     )
 }
 
-# 使用示例
+
 read_config "ace-base.config"
 
 # 访问变量
