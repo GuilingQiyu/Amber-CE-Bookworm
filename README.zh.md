@@ -37,6 +37,8 @@ https://share.spark-app.store/index.php?share/folder&user=1&sid=GnktisUQ
 
 ## 从源代码构建指南
 
+Single Build: ./build-pkg.sh pkg
+
 ### Debian
 
 ```
