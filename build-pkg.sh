@@ -21,7 +21,7 @@ read_config() {
     )
 }
 
-
+pushd $(dirname $(realpath $0))
 read_config "ace-base.config"
 
 # 访问变量
@@ -41,3 +41,4 @@ target_dir="${1}"   # 要处理的目标目录
 	bash replacer.sh ${target_dir}/
 	cd pkg/opt/apps/$PKG_NAME/files && bash build-container.sh $(shell uname -m)
 	bash linker.sh ${target_dir}/
+popd
