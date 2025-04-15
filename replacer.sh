@@ -87,5 +87,6 @@ find "$target_dir" -type d | awk -F/ '{print NF, $0}' | sort -n | cut -d' ' -f2-
         mv -v "$dir" "$parent_path/$newdirname"
     fi
 done
+    
 
 echo "处理完成！"
