@@ -13,4 +13,5 @@ Package: cn.flamescion.bookworm-compatibility-mode
 Architecture: any
 Multi-Arch: foreign
 Depends: ${misc:Depends},bubblewrap,flatpak,zenity,policykit-1 | pkexec | polkit-1 | polkit,systemd,procps
+Conflicts: ace-host-integration
 Description: bwrap wrapper for install and running debs inside a bookworm container
