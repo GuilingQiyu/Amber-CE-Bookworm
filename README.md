@@ -18,7 +18,7 @@ Please use `git clone --recurse-submodules` to obtain the env
 
 ## Install Guide（Debian/Fedora/Arch)
 
-Share Link：https://share.spark-app.store/index.php?share/folder&user=1&sid=wHP86Kp4
+Share Link：https://mirrors.sdu.edu.cn/spark-store/amber-ce/
 
 Ubuntu 18.04 Need install https://packages.debian.org/buster/bubblewrap
 

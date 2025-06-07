@@ -14,7 +14,7 @@
 ## 安装指南 （Debian/Fedora/Arch)
 
 
-分享链接：https://share.spark-app.store/index.php?share/folder&user=1&sid=wHP86Kp4
+分享链接：https://mirrors.sdu.edu.cn/spark-store/amber-ce/
 
 Ubuntu 18.04 需要安装 https://packages.debian.org/buster/bubblewrap 
 
