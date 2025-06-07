@@ -3,7 +3,7 @@
 ########################################
 # 配置部分
 ########################################
-config_file="ace-base.config"  # 配置文件路径
+config_file="ace-base-build.config"  # 配置文件路径
 if [[ -z "$1" ]];then
 echo "Need TARGET DIR"
 exit

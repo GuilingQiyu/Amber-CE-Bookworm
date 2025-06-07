@@ -1,0 +1,13 @@
+Package: @PKG_NAME@
+Source: amber-ce
+Version: @VERSION@
+Architecture: @ARCH@
+Maintainer: shenmo <shenmo@spark-app.store>
+Installed-Size: 145627
+Depends: bubblewrap, flatpak, zenity, policykit-1 | pkexec | polkit-1 | polkit, systemd, procps
+Section: misc
+Conflists: ace-host-integration
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://gitee.com/amber-ce/amber-ce-bookworm/
+Description: bwrap wrapper for install and running debs inside a @PRETTY_NAME@ container

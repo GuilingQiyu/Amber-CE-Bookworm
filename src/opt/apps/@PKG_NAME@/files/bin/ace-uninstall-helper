@@ -54,7 +54,7 @@ fi
 if [ -f "$DPKG_LIST_FILE" ]; then
 
     if grep -q "$IN_CONTAINER_PATH" "$DPKG_LIST_FILE" || grep -q "/opt/apps/$PKGNAME_GUESS/entries/applications/$PKGNAME_GUESS.desktop" "$DPKG_LIST_FILE"; then
-        bookworm-run apt autopurge $PKGNAME_GUESS -y
+        @EXEC_NAME@ apt autopurge $PKGNAME_GUESS -y
 		ret=$?
 		if [ "$ret" = "0" ];then
 			echo "Operation succeeded."
@@ -73,7 +73,7 @@ fi
         if grep -q "$IN_CONTAINER_PATH" "$file"; then
             PKGNAME_GUESS=$(basename "$file" .list | cut -d':' -f1)
             echo "Get pkgname $PKGNAME_GUESS, uninstalling..."
-            bookworm-run apt autopurge $PKGNAME_GUESS -y
+            @EXEC_NAME@ apt autopurge $PKGNAME_GUESS -y
 		ret=$?
 		if [ "$ret" = "0" ];then
 			echo "Operation succeeded."
