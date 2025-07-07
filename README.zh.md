@@ -30,7 +30,7 @@ Arch：`yay -S amber-ce-bookworm`
 
 使用方法： bookworm-run-x86 
 
-https://share.spark-app.store/index.php?share/folder&user=1&sid=GnktisUQ
+https://mirrors.sdu.edu.cn/spark-store/amber-ce/
 
 ---
 

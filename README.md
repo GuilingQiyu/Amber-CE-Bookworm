@@ -35,7 +35,7 @@ Run an amd64 Debian Bookworm container via LATX
 
 Command： bookworm-run-x86 
 
-https://share.spark-app.store/index.php?share/folder&user=1&sid=GnktisUQ
+https://mirrors.sdu.edu.cn/spark-store/amber-ce/
 
 ---
 
