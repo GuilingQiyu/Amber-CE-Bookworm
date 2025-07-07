@@ -1,4 +1,4 @@
-amber-ce-bookworm (12.8.4) UNRELEASED; urgency=low
+amber-ce-bookworm (12.8.5) UNRELEASED; urgency=low
   * 通用 ACE 构建，现不再需要单独使用构建脚本
   * 更方便地更改成其他ACE
   * 现可在容器内使用 dpkg-buildpackage
