@@ -18,7 +18,7 @@ Please use `git clone --recurse-submodules` to obtain the env
 
 ## Install Guide（Debian/Fedora/Arch)
 
-Share Link：https://mirrors.sdu.edu.cn/spark-store/amber-ce/
+Share Link：https://mirrors.sdu.edu.cn/spark-store/amber-ce/  or  https://share.spark-app.store/index.php?share/folder&user=1&sid=Ua5mg4sP
 
 Ubuntu 18.04 Need install https://packages.debian.org/buster/bubblewrap
 
@@ -35,7 +35,7 @@ Run an amd64 Debian Bookworm container via LATX
 
 Command： bookworm-run-x86 
 
-https://mirrors.sdu.edu.cn/spark-store/amber-ce/
+https://mirrors.sdu.edu.cn/spark-store/amber-ce/  or https://share.spark-app.store/index.php?share/folder&user=1&sid=Ua5mg4sP
 
 ---
 

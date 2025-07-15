@@ -14,7 +14,7 @@
 ## 安装指南 （Debian/Fedora/Arch)
 
 
-分享链接：https://mirrors.sdu.edu.cn/spark-store/amber-ce/
+分享链接：https://mirrors.sdu.edu.cn/spark-store/amber-ce/  或者  https://share.spark-app.store/index.php?share/folder&user=1&sid=Ua5mg4sP
 
 Ubuntu 18.04 需要安装 https://packages.debian.org/buster/bubblewrap 
 
@@ -30,7 +30,7 @@ Arch：`yay -S amber-ce-bookworm`
 
 使用方法： bookworm-run-x86 
 
-https://mirrors.sdu.edu.cn/spark-store/amber-ce/
+https://mirrors.sdu.edu.cn/spark-store/amber-ce/  或者 https://share.spark-app.store/index.php?share/folder&user=1&sid=Ua5mg4sP
 
 ---
 
