@@ -62,5 +62,5 @@ if [ $copied -eq 1 ]; then
     echo "$nvidia_version" > "$ACE_DIR/current_version"
     log.info "NVIDIA 驱动库已成功链接 Nvidia Driver Libs are successfully linked. "
 else
-    log.error "未找到有效 NVIDIA 库文件 No valid NVIDIA Driver Libs found."
+    log.info "未找到有效 NVIDIA 库文件 No valid NVIDIA Driver Libs found."
 fi
